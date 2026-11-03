@@ -10,8 +10,9 @@ We provide the PyTorch implementation of our NeuroImage submission ["mT-Net"]().
 ### Install requirements
 pip install -r requirements.txt
 
-### Sample set
+### Install data
 The pre-trained model weights and sample data are available for download via [QuarkCloud](https://pan.quark.cn/s/486867ece841).
+Download and extract "data" to the root directory of the project.
 
 ### Preprocess
 ```python
